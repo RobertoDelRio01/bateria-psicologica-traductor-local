@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+build/
+dist/
+*.spec
+
+model_cache/
+_internal/
+Traductor_Funcion_Local_portable/
+Sayira_te_escucha/
+
+*.zip
+*.7z
+
